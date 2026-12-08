@@ -11,7 +11,7 @@ Summary: Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF 
 
 Development: https://github.com/firecrawl/anydoc
 
-Documentation: https://github.com/firecrawl/anydoc/blob/v0.2.4/README.md
+Documentation: https://github.com/firecrawl/anydoc/blob/v0.2.5/README.md
 
 Fast Rust library that converts documents (Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF) into clean GitHub-Flavored Markdown. Includes bindings for [Node.js](node/README.md), [Python](python/README.md), and the [browser](wasm/README.md) (WebAssembly).
 
